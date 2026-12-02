@@ -8,7 +8,7 @@ categories, and tags, all with a beautiful, custom theme with already-implemente
 search functionality. All of the included sample content is automatically created 
 in your account dashboard when you sign up for a free trial of ButterCMS.
 
-[View our live demo hosted at Heroku](https://java-starter-buttercms.herokuapp.com/), or you can click a button below
+[View our live demo hosted on Vercel](https://java-starter-buttercms.vercel.app/), or you can click a button below
 to deploy your own copy of our starter project to the provider of your  choice.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ButterCMS/java-starter-buttercms&env%5BJAVA_BUTTER_CMS_API_KEY%5D=check%20https://buttercms.com/settings)
