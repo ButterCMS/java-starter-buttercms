@@ -88,6 +88,13 @@ and institute a full content workflow connected to your ButterCMS account. Smoot
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ButterCMS/java-starter-buttercms&env%5BJAVA_BUTTER_CMS_API_KEY%5D=check%20https://buttercms.com/settings)
 
+#### Vercel
+
+The live demo runs on Vercel, built from the `Dockerfile` and `vercel.json` in this repository. It needs these environment variables:
+
+- `JAVA_BUTTER_CMS_API_KEY`: your ButterCMS API token
+- `JAVA_BUTTER_CMS_PREVIEW`: optional, `false` hides draft content
+
 
 ### 6. Previewing Draft Changes
 
